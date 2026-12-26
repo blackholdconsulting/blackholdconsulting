@@ -29,6 +29,12 @@ Una skill es un archivo de texto que enseña a la IA a hacer una tarea concreta:
 - **[Mapa de búsquedas por intención](https://github.com/blackholdconsulting/skills-seo-geo/blob/main/skills/seo-mapa-busquedas/SKILL.md)**: decide qué página debe responder a cada búsqueda.
 - **[Presupuesto de reforma por partidas](https://github.com/blackholdconsulting/skills-negocios-locales/blob/main/skills/reformas-presupuesto/SKILL.md)**: convierte las notas de una visita en partidas, mediciones y exclusiones.
 
+## Apps para programadores
+
+**[Analizador de cabeceras de seguridad](https://www.blackholdconsulting.com/codigo/apps/cabeceras-seguridad/)**: escribe la dirección de una web, mira qué nota saca y copia el código para mejorarla.
+
+Hay otras quince para arreglar errores de CORS, comprobar webhooks, buscar claves expuestas, leer registros o entender un cron. [Usarlas en la web](https://www.blackholdconsulting.com/codigo/apps/) · [Ver el código](https://github.com/blackholdconsulting/apps-para-programadores)
+
 ## Código para datos españoles
 
 **[validadores-es](https://github.com/blackholdconsulting/validadores-es)**: doce funciones en JavaScript, Python y PHP para validar NIF, CIF, IBAN, CUPS o referencias catastrales y calcular facturas con IVA e IRPF. Las tres versiones pasan las mismas pruebas. [Pruébalas en el navegador](https://www.blackholdconsulting.com/codigo/).
